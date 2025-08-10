@@ -1,0 +1,103 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="250dp"
+    android:height="180dp"
+    android:viewportWidth="250"
+    android:viewportHeight="180">
+
+    <!-- Background -->
+    <path
+        android:pathData="M0,0L250,0L250,180L0,180Z"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- Border -->
+    <path
+        android:pathData="M0,0L250,0L250,180L0,180Z"
+        android:strokeColor="#E7E6E6"
+        android:strokeWidth="2"
+        android:fillColor="@android:color/transparent"/>
+
+    <!-- Header -->
+    <path
+        android:pathData="M10,10L240,10L240,30L10,30Z"
+        android:fillColor="#EF3434"/>
+
+    <!-- Month text area -->
+    <path
+        android:pathData="M20,15L130,15L130,25L20,25Z"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- Calendar grid lines -->
+    <path
+        android:pathData="M15,40L235,40"
+        android:strokeColor="#E7E6E6"
+        android:strokeWidth="1"/>
+    <path
+        android:pathData="M15,60L235,60"
+        android:strokeColor="#E7E6E6"
+        android:strokeWidth="1"/>
+    <path
+        android:pathData="M15,80L235,80"
+        android:strokeColor="#E7E6E6"
+        android:strokeWidth="1"/>
+    <path
+        android:pathData="M15,100L235,100"
+        android:strokeColor="#E7E6E6"
+        android:strokeWidth="1"/>
+    <path
+        android:pathData="M15,120L235,120"
+        android:strokeColor="#E7E6E6"
+        android:strokeWidth="1"/>
+    <path
+        android:pathData="M15,140L235,140"
+        android:strokeColor="#E7E6E6"
+        android:strokeWidth="1"/>
+    <path
+        android:pathData="M15,160L235,160"
+        android:strokeColor="#E7E6E6"
+        android:strokeWidth="1"/>
+
+    <!-- Vertical grid lines -->
+    <path
+        android:pathData="M47,40L47,160"
+        android:strokeColor="#E7E6E6"
+        android:strokeWidth="1"/>
+    <path
+        android:pathData="M79,40L79,160"
+        android:strokeColor="#E7E6E6"
+        android:strokeWidth="1"/>
+    <path
+        android:pathData="M111,40L111,160"
+        android:strokeColor="#E7E6E6"
+        android:strokeWidth="1"/>
+    <path
+        android:pathData="M143,40L143,160"
+        android:strokeColor="#E7E6E6"
+        android:strokeWidth="1"/>
+    <path
+        android:pathData="M175,40L175,160"
+        android:strokeColor="#E7E6E6"
+        android:strokeWidth="1"/>
+    <path
+        android:pathData="M207,40L207,160"
+        android:strokeColor="#E7E6E6"
+        android:strokeWidth="1"/>
+
+    <!-- Today highlight circle -->
+    <circle
+        android:cx="95"
+        android:cy="70"
+        android:radius="12"
+        android:fillColor="#EF3434"/>
+
+    <!-- Task indicators -->
+    <circle
+        android:cx="60"
+        android:cy="88"
+        android:radius="2"
+        android:fillColor="#0E9384"/>
+    <circle
+        android:cx="128"
+        android:cy="108"
+        android:radius="2"
+        android:fillColor="#0094BC"/>
+</vector>
